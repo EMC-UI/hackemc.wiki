@@ -27,7 +27,7 @@ Drop-in and let us help you get your dev environment setup ( see instructions be
 * 12:30 - 3:00 - Team Hacking Session 4
 * 3:00 - 5:00 - [Break Room] **Show & Tell** Happy Hour! 
 
-<Apps will be installed on the build monitors and demoed at the next site WAG>
+`Apps will be installed on the build monitors and demoed at the next site WAG`
 
 ## Development Environment Setup
 [Instructions](https://github.com/EMC-UI/hackemc/wiki/Development-Environment-System-Setup)
@@ -37,4 +37,3 @@ Drop-in and let us help you get your dev environment setup ( see instructions be
 * [Coffee Monitoring App] (https://github.com/EMC-UI/coffee-monitor)
 * [Twitter App] (https://github.com/EMC-UI/emc-hack-tweets)
 
-## Additional 
