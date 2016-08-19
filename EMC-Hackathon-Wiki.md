@@ -10,7 +10,7 @@ Come to Red Cloud and let us help you get your dev environment setup. ( See inst
 * 9:00 - 10:00 - [Break Room] **Keynote Speaker**
 * 10:00 - 10:30 - [Break Room] Example / Seed Project Overview
 * 10:30 - Noon - Team Hacking Session 1 (see room assignments.)
-* Noon-ish - [Break room] **Lunch** is served (grab some grub and chat OR get back to hacking!)
+* Noon-ish - [Break room] **Lunch** grab some grub and chat OR get back to hacking!
 * 12:30 - 4:30 - Team Hacking session 2 
 * 4:30 - [Red Cloud] Team Check-in  
 
@@ -18,7 +18,7 @@ Come to Red Cloud and let us help you get your dev environment setup. ( See inst
 * 8:30 - 9:00 - [Break Room] Donuts and Social Gathering. 
 * 9:00 - 10:00 - [Break Room / Red Cloud] **Aspirin Session** Open forum to discuss headaches and pains, Q&A, tools & tricks, etc.
 * 10:00 - noon - Team Hacking Session 3 
-* Noon-ish - [Break Room] **Lunch** is served (Taco Tuesday!)
+* Noon-ish - [Break Room] **Lunch** Taco Tuesday!
 * 12:30 - 3:00 - Team Hacking Session 4
 * 3:00 - 5:00 - [Break Room] **Show & Tell** Happy Hour! 
 
