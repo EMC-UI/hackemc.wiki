@@ -32,8 +32,8 @@ Come to Red Cloud and let us help you get your dev environment setup. ( See inst
 [Instructions](https://github.com/EMC-UI/hackemc/wiki/Development-Environment-System-Setup)
 
 ## Example / Seed Projects (Scroll down for README)
-[Stash App] (https://github.com/EMC-UI/emc-stash-widget)
-[Coffee Monitoring App] (https://github.com/EMC-UI/coffee-monitor)
-[Twitter App] (https://github.com/EMC-UI/emc-hack-tweets)
+* [Stash App] (https://github.com/EMC-UI/emc-stash-widget)
+* [Coffee Monitoring App] (https://github.com/EMC-UI/coffee-monitor)
+* [Twitter App] (https://github.com/EMC-UI/emc-hack-tweets)
 
 
