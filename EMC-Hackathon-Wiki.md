@@ -22,6 +22,7 @@ Come to Red Cloud and let us help you get your dev environment setup. ( See inst
 * 12:30 - 3:00 - Team Hacking Session 4
 * 3:00 - 5:00 - [Break Room] **Show & Tell** Happy Hour! 
 
+
 ## Development Environment Setup
 
 ## Example / Seed Projects
