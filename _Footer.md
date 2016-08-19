@@ -1,1 +1,1 @@
-Slack it at [Build_cool_stuff] (https://build-cool-stuff.slack.com)
+Slack it at [Build_cool_stuff] (https://build-cool-stuff.slack.com) - don't forget to join the [#hackathon_2016](https://build-cool-stuff.slack.com/messages/hackathon_2016/) channel!
