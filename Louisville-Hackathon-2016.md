@@ -1,6 +1,11 @@
-# Welcome to the EMC Hack-a-thon wiki!
+# EMC Hack-a-thon 2016
 
-## Schedule 2016 Hack-a-thon
+**Hack-A-Thon** (noun) A designated time set apart for mob programming to learn and experiment.
+
+## About
+This year's Hack-a-thon will be focused on building web apps and understanding the anatomy of a modern application using something like a MEAN Stack.
+
+## Schedule
 ### Day 0 - Friday Aug, 26th
 * 10am - 2pm - [Red Cloud] **Registration and Dev Environment Help**
 Come to Red Cloud and let us help you get your dev environment setup. ( See instructions below )
