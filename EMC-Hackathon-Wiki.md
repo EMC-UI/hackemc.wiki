@@ -1,8 +1,8 @@
-# Welcome to the emc hackathon wiki!
+# Welcome to the EMC Hack-a-thon wiki!
 
-## Schedule 2016 Hackathon
+## Schedule 2016 Hack-a-thon
 ### Day 0 - Friday Aug, 26th
-* 10am - 2pm - [Redcloud] **Registration and Dev Environment Help**
+* 10am - 2pm - [Red Cloud] **Registration and Dev Environment Help**
 Come to Red Cloud and let us help you get your dev environment setup. ( See instructions below )
 
 ### Day 1 - Monday Aug, 29th
@@ -12,7 +12,7 @@ Come to Red Cloud and let us help you get your dev environment setup. ( See inst
 * 10:30 - Noon - Team Hacking Session 1 (see room assignments.)
 * Noon-ish - [Break room] **Lunch** is served (grab some grub and chat OR get back to hacking!)
 * 12:30 - 4:30 - Team Hacking session 2 
-* 4:30 [Red Cloud] Team check-in  
+* 4:30 - [Red Cloud] Team Check-in  
 
 ### Day 2 - Tuesday Aug, 30th
 * 8:30 - 9:00 - [Break Room] Donuts and Social Gathering. 
