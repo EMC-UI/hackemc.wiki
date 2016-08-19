@@ -8,7 +8,7 @@ Come to Red Cloud and let us help you get your dev environment setup. ( See inst
 ### Day 1 - Monday Aug, 29th
 * 8:30 - 9:00 - [Break Room] **Bagels and Social Wake-Up** Stretching exercises provided by Duc Ho
 * 9:00 - 10:00 - [Break Room] **Keynote Speaker**
-* 10:00 - 10:30 - [Break Room] Example / Seed Project Overview
+* 10:00 - 10:30 - [Break Room] **Example / Seed Project Overview** Quick demo of the Projects
 * 10:30 - Noon - Team Hacking Session 1 (see room assignments.)
 * Noon-ish - [Break room] **Lunch** grab some grub and chat OR get back to hacking!
 * 12:30 - 4:30 - Team Hacking session 2 
