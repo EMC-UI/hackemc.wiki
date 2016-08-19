@@ -29,6 +29,7 @@ Come to Red Cloud and let us help you get your dev environment setup. ( See inst
 
 
 ## Development Environment Setup
+[Instructions](https://github.com/EMC-UI/hackemc/wiki/Development-Environment-System-Setup)
 
 ## Example / Seed Projects
 
