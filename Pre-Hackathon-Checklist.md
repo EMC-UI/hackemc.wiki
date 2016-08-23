@@ -12,7 +12,7 @@
    + demonstrate you can run a project (clone a repo, build it, run it)
    + pick your grub
    + get your t-shirt  (limited amount)
-4. Get familar with the technology _Codepen.io_
+4. Get familar with the technology - _Codepen.io_
    + AngularJS
    + Javascript
    + HTML
