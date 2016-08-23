@@ -11,7 +11,7 @@ This year's Hack-a-thon will be focused on building web apps and understanding t
 Drop-in and let us help you get your dev environment setup ( see instructions below ). Expect this will be a 10 minute process to verify you are ready for the hack-a-thon. For those who are new to git, we will be providing you a quick tutorial to get you ready to **git** Day 1! 
 
 ### Day 1 - Monday Aug, 29th
-* 8:30 - 9:00 - [Break Room] **Bagels and Social Wake-Up** Stretching exercises provided by Duc Ho
+* 8:30 - 9:00 - [Break Room] **Bagels / Donuts and Social Wake-Up** Stretching exercises provided by Duc Ho
 * 9:00 - 10:00 - [Break Room] **Keynote Speaker**
 * 10:00 - 10:30 - [Break Room] **Example / Seed Project Overview** Quick demo of the Projects
 * 10:30 - Noon - Team Hacking Session 1 (see room assignments.)
@@ -20,7 +20,7 @@ Drop-in and let us help you get your dev environment setup ( see instructions be
 * 4:30 - [Red Cloud] Team Check-in  
 
 ### Day 2 - Tuesday Aug, 30th
-* 8:30 - 9:00 - [Break Room] Donuts and Social Gathering. 
+* 8:30 - 9:00 - [Break Room] *Bagels / Donuts and Social Gathering* 
 * 9:00 - 10:00 - [Break Room / Red Cloud] **Aspirin Session** Open forum to discuss headaches and pains, Q&A, tools & tricks, etc.
 * 10:00 - noon - Team Hacking Session 3 
 * Noon-ish - [Break Room] **Lunch** Taco Tuesday!
