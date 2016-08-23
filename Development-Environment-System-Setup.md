@@ -1,6 +1,6 @@
 #Tools To Install
 
-### Install NodeJS ( Development Shell )
+### NodeJS ( Development Shell )
 https://nodejs.org/en/download/
 
 ### Git Desktop ( Source Control )
@@ -11,4 +11,5 @@ https://build-cool-stuff.slack.com/downloads
 
 ### IDE ( Write Code )
 Webstorm: https://www.jetbrains.com/webstorm/download/
+
 Atom: https://atom.io/
