@@ -4,4 +4,4 @@
 [Louisville EMC Hackathon 2016](https://github.com/EMC-UI/hackemc/wiki/Louisville-Hackathon-2016)
 
 ##Getting started
-[Development setup](https://github.com/EMC-UI/hackemc/wiki/Development-Environment-System-Setup)
+[Tools](https://github.com/EMC-UI/hackemc/wiki/Development-Environment-System-Setup)
