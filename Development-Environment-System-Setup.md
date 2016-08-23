@@ -1,15 +1,14 @@
 #Tools To Install
 
 ### NodeJS ( Development Shell )
-https://nodejs.org/en/download/
+* https://nodejs.org/en/download/
 
 ### Git Desktop ( Source Control )
-https://desktop.github.com/
+* https://desktop.github.com/
 
 ### Slack ( Team Communication )
-https://build-cool-stuff.slack.com/downloads
+* https://build-cool-stuff.slack.com/downloads
 
 ### IDE ( Write Code )
-Webstorm: https://www.jetbrains.com/webstorm/download/
-
-Atom: https://atom.io/
+* Webstorm: https://www.jetbrains.com/webstorm/download/
+* Atom: https://atom.io/
