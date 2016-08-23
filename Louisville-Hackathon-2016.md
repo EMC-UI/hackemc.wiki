@@ -33,7 +33,7 @@ Drop-in and let us help you get your dev environment setup ( see instructions be
 
 ## Development Environment Setup
 * [Pre-Hackathon Checklist](https://github.com/EMC-UI/hackemc/wiki/Pre-Hackathon-Checklist)
-* [Tools list](https://github.com/EMC-UI/hackemc/wiki/Development-Environment-System-Setup)
+* [Tools to Install](https://github.com/EMC-UI/hackemc/wiki/Development-Environment-System-Setup)
 
 ## Example / Seed Projects (Scroll down for README)
 * [Stash App] (https://github.com/EMC-UI/emc-stash-widget)
