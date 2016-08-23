@@ -32,7 +32,7 @@ Drop-in and let us help you get your dev environment setup ( see instructions be
 `Apps will be installed on the build monitors and demoed at the next site WAG`
 
 ## Development Environment Setup
-[Instructions](https://github.com/EMC-UI/hackemc/wiki/Development-Environment-System-Setup)
+[Tools](https://github.com/EMC-UI/hackemc/wiki/Development-Environment-System-Setup)
 
 ## Example / Seed Projects (Scroll down for README)
 * [Stash App] (https://github.com/EMC-UI/emc-stash-widget)
