@@ -1,5 +1,7 @@
 # EMC Hack-a-thon 2016
 
+![2016 hackathon](https://github.com/EMC-UI/hackemc/blob/gh-pages/resources/sticker_2016.png)
+
 **hack-a-thon** (noun) A designated time set apart for mob programming to learn and experiment.
 
 ## About
@@ -20,7 +22,7 @@ Drop-in and let us help you get your dev environment setup ( see instructions be
 * 4:30 - [Red Cloud] Team Check-in  
 
 ### Day 2 - Tuesday Aug, 30th
-* 8:30 - 9:00 - [Break Room] *Bagels / Donuts and Social Gathering* 
+* 8:30 - 9:00 - [Break Room] **Bagels / Donuts and Social Gathering** 
 * 9:00 - 10:00 - [Break Room / Red Cloud] **Aspirin Session** Open forum to discuss headaches and pains, Q&A, tools & tricks, etc.
 * 10:00 - noon - Team Hacking Session 3 
 * Noon-ish - [Break Room] **Lunch** Taco Tuesday!
