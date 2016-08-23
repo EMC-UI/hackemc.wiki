@@ -32,7 +32,8 @@ Drop-in and let us help you get your dev environment setup ( see instructions be
 `Apps will be installed on the build monitors and demoed at the next site WAG`
 
 ## Development Environment Setup
-[Tools](https://github.com/EMC-UI/hackemc/wiki/Development-Environment-System-Setup)
+* [Pre-Hackathon Checklist](https://github.com/EMC-UI/hackemc/wiki/Pre-Hackathon-Checklist)
+* [Tools list](https://github.com/EMC-UI/hackemc/wiki/Development-Environment-System-Setup)
 
 ## Example / Seed Projects (Scroll down for README)
 * [Stash App] (https://github.com/EMC-UI/emc-stash-widget)
