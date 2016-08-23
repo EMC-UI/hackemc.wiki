@@ -5,7 +5,7 @@
 **hackathon** (noun) A designated time set apart for mob programming to learn and experiment.
 
 ## About
-This year's Hackathon will be focused on building web apps and understanding the anatomy of a modern application using something like a MEAN Stack.
+This year's Hackathon will be focused on building web apps and understanding the anatomy of a modern web application using something like a MEAN Stack.
 
 ## Schedule
 ### Day 0 - Friday Aug, 26th
