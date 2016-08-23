@@ -2,15 +2,15 @@
 
 # EMC Hack-a-thon 2016
 
-**hack-a-thon** (noun) A designated time set apart for mob programming to learn and experiment.
+**hackathon** (noun) A designated time set apart for mob programming to learn and experiment.
 
 ## About
-This year's Hack-a-thon will be focused on building web apps and understanding the anatomy of a modern application using something like a MEAN Stack.
+This year's Hackathon will be focused on building web apps and understanding the anatomy of a modern application using something like a MEAN Stack.
 
 ## Schedule
 ### Day 0 - Friday Aug, 26th
 * 10am - 2pm - [Red Cloud] **Registration and Dev Environment Help**
-Drop-in and let us help you get your dev environment setup ( see instructions below ). Expect this will be a 10 minute process to verify you are ready for the hack-a-thon. For those who are new to git, we will be providing you a quick tutorial to get you ready to **git** Day 1! 
+Drop-in and let us help you get your dev environment setup ( see instructions below ). Expect this will be a 10 minute process to verify you are ready for the hackathon. For those who are new to git, we will be providing you a quick tutorial to get you ready to **git** Day 1! 
 
 ### Day 1 - Monday Aug, 29th
 * 8:30 - 9:00 - [Break Room] **Bagels / Donuts and Social Wake-Up** Stretching exercises provided by Duc Ho
