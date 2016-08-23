@@ -1,6 +1,6 @@
 ![2016 hackathon](https://github.com/EMC-UI/hackemc/blob/gh-pages/resources/sticker_2016.png)
 
-# EMC Hack-a-thon 2016
+# EMC Hackathon 2016
 
 **hackathon** (noun) A designated time set apart for mob programming to learn and experiment.
 
