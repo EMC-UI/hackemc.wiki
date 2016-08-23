@@ -4,7 +4,8 @@
 [Louisville EMC Hackathon 2016](https://github.com/EMC-UI/hackemc/wiki/Louisville-Hackathon-2016)
 
 ## Getting started
-* [Pre-Hackathon Check list](https://github.com/EMC-UI/hackemc/wiki/Pre-Hackathon-Checklist}
+* [Pre-Hackathon Check list](https://github.com/EMC-UI/hackemc/wiki/Pre-Hackathon-Checklist)
+
 * [Tools to Install] (https://github.com/EMC-UI/hackemc/wiki/Development-Environment-System-Setup)
 
 ## Helps & Hints
