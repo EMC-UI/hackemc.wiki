@@ -9,7 +9,7 @@
 2. Review The projects
    + [emc-stash-widget] (https://github.com/EMC-UI/emc-stash-widget)
    + [coffee monitor] ()
-   + [twitter] ()
+   + [twitter] (https://github.com/EMC-UI/emc-hackathon-tweets)
 3. Verify and Register **Friday Aug 26**
    + demonstrate you can run a project (clone a repo, build it, run it)
    + pick your grub
