@@ -5,4 +5,4 @@
 
 ##Getting started
 [Git Cheat Sheet] (https://github.com/EMC-UI/hackemc/blob/gh-pages/resources/git_cheat_sheet.pdf)
-[Tools](https://github.com/EMC-UI/hackemc/wiki/Development-Environment-System-Setup)
+[Tools] (https://github.com/EMC-UI/hackemc/wiki/Development-Environment-System-Setup)
