@@ -1,6 +1,7 @@
 # Steps to ensure a successful Hackathon
-1. Join the "build-cool-stuff" slack team
+1. Join the **build_cool_stuff** slack team
    + sign in with your emc email address
+   + Join the **#hackathon_2016** channel
 1. Setup your Development Environment 
    + IDE / Editor 
    + node.js 
