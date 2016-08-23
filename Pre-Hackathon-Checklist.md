@@ -3,13 +3,8 @@
    + sign in with your emc email address (link in footer)
    + Join the **#hackathon_2016** channel
 1. Setup your Development Environment 
-   + IDE / Editor 
-   + node.js 
-   + grunt
-   + bower 
-   + npm
-   + mongo
-   + express
+   + [Development Environment Setup System](https://github.com/EMC-UI/hackemc/wiki/Development-Environment-System-Setup)
+   + (for those interested a windows VM with the tools installed, please talk to Vince)
 1. Review The projects
    + [emc-stash-widget] (https://github.com/EMC-UI/emc-stash-widget)
    + [coffee monitor] (https://github.com/EMC-UI/coffee-monitor)
