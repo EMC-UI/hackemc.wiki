@@ -1,10 +1,20 @@
 # Steps to ensure a successful Hackathon
 1. Setup your Development Environment
-   ++ Development Environment is ready to go
+   + IDE / Editor 
+   + node.js 
+   + grunt
+   + bower 
+   + npm
+   + mongo
 2. Review The projects
-3. Verify and Register 
+   + 
+3. Verify and Register **Friday Aug 26**
    + demonstrate you can run a project (clone a repo, build it, run it)
    + pick your grub
    + get your t-shirt  (limited amount)
-4. read up on the technology
+4. Get familar with the technology _Codepen.io_
+   + AngularJS
+   + Javascript
+   + HTML
+   + CSS
 5. rest up!
