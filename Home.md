@@ -4,4 +4,5 @@
 [Louisville EMC Hackathon 2016](https://github.com/EMC-UI/hackemc/wiki/Louisville-Hackathon-2016)
 
 ##Getting started
+[Git Cheat Sheet] (https://github.com/EMC-UI/hackemc/blob/gh-pages/resources/git_cheat_sheet.pdf)
 [Tools](https://github.com/EMC-UI/hackemc/wiki/Development-Environment-System-Setup)
