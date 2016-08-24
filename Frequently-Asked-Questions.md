@@ -5,7 +5,7 @@ A: YES!
 ## Q: **Which Editor/IDE should I use?**
 A: Pick the one you want to use - install them and try them out.  Take each of the out for a test drive ...kick the tires, see which you like. If you don't which to use, check with your team mates - having similar tools will help when you are pair programming.
 
-## Q: **Do I have to choose one of the projects or can I do something else?**
+## Q: **Do I have to choose one of the projects provided or can I do something else?**
 A: The projects are available for you to start with and provide you with a "birdhouse" to build.  You are free to do whatever with the project - change it into whatever you want!  You can also create your own if you want.
 
 ## Q: **How will the team communicate?**
