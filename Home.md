@@ -11,4 +11,4 @@
 ## Helps & Hints
 * [Hackathon Check list] (https://github.com/EMC-UI/hackemc/wiki/Hackathon-Check-List)
 * [Git Cheat Sheet] (https://github.com/EMC-UI/hackemc/blob/gh-pages/resources/git_cheat_sheet.pdf)
-* [FAQ] (https://github.com/EMC-UI/hackemc/wiki/FAQ)
+* [FAQ] (https://github.com/EMC-UI/hackemc/wiki/Frequently-Asked-Questions)
