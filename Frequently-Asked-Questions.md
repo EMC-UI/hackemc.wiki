@@ -13,3 +13,9 @@ A: Each team has a Slack channel that can be used to communicate with each other
 
 ## Q: **I have a question about a project, how do I get help?**
 A: Slack!  Each project has a slack channel - post your question and see what other teams have also posted.
+
+## Q: **Do I have to choose one of the projects or can I do something else?**
+A: The projects are available for you to start with and provide you with a "birdhouse" to build.  You are free to do whatever with the project - change it into whatever you want!  You can also create your own if you want.
+
+## Q: **Can I keep hacking after the hackathon is over?**
+A: YES! The projects are on github and available to access after the hackathon.
