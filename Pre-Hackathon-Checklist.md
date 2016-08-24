@@ -1,7 +1,9 @@
 # Steps to ensure a successful Hackathon
 1. Join the **build_cool_stuff** slack team
-   + sign in with your emc email address (link in footer)
+   + Sign in with your emc email address (link in footer)
    + Join the **#hackathon_2016** channel
+   + Join your team channel
+   + Join the channel associated with your project
 1. Setup your Development Environment 
    + [Development Environment Setup System](https://github.com/EMC-UI/hackemc/wiki/Development-Environment-System-Setup)
    + (for those interested a windows VM with the tools installed, please talk to Vince)
@@ -11,7 +13,6 @@
    + [twitter] (https://github.com/EMC-UI/emc-hackathon-tweets)
 1. Verify and Register **Friday Aug 26 in Red Cloud from 11am - 2pm**
    + Demonstrate your environment (clone a project repo, build it, run it - WIN)
-   + Pick your grub
    + Get your Swag
 1. Get familiar with the technology - _...play with it in **Codepen.io**_
    + HTML
