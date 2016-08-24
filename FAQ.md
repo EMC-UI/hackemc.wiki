@@ -1,10 +1,10 @@
 # Frequently Asked Questions
 
 ## Q: **Do I need to bring my laptop?** 
-### A: YES!
+##### A: YES!
 
 ## Q: **Which Editor/IDE should I use?**
-#### A: Pick the one you want to use - install them and try them out.  Take each of the out for a test drive ...kick the tires, see which you like. If you don't which to use, check with your team mates - having similar tools will help when you are pair programming.
+##### A: Pick the one you want to use - install them and try them out.  Take each of the out for a test drive ...kick the tires, see which you like. If you don't which to use, check with your team mates - having similar tools will help when you are pair programming.
 
 ## Q: **How will I know when lunch is ready?**
 #### A: All hackathon announcements will be sent out using Slack.  Everyone should be signed into the build_cool_things slack team and joined the #hackathon_2016 channel.  Look for all Hackathon announcements on this channel.
