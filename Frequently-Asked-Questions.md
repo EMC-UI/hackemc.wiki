@@ -1,4 +1,3 @@
-# Frequently Asked Questions
 
 ## Q: **Do I need to bring my laptop?** 
 A: YES!
