@@ -12,4 +12,4 @@
 ### IDE ( Write Code )
 * Webstorm: https://www.jetbrains.com/webstorm/download/
 * Atom: https://atom.io/
-* RoboMongo: GUI tool for Mongo https://robomongo.org/download
+* Robomongo: GUI tool for Mongo https://robomongo.org/download
