@@ -31,3 +31,6 @@ Plan to spend the hackathon with your team working together. You will be working
 * Share 
 * Kindergarten playground rules assumed - play nice!
 * Shower ... ha ha ha ... but, seriously - you will be hanging out together!
+
+## Wanna be a ROCKSTAR Hacker? 
+Here's a few tips... Have fun and encourage learning.  Share and listen.  Knuckle-bump your team lead - they deserve it!
