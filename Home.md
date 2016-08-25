@@ -14,3 +14,4 @@
 ## Helps & Hints
 * [Git Cheat Sheet] (https://github.com/EMC-UI/hackemc/blob/gh-pages/resources/git_cheat_sheet.pdf)
 * [FAQ] (https://github.com/EMC-UI/hackemc/wiki/Frequently-Asked-Questions)
+* [Cool Links](https://github.com/EMC-UI/hackemc/wiki/Mushrooms,-Coins,-and-Flower-Power!)
