@@ -6,8 +6,10 @@
 ## Getting started
 * [Pre-Hackathon Check list](https://github.com/EMC-UI/hackemc/wiki/Pre-Hackathon-Checklist)
 * [Hackathon Check list] (https://github.com/EMC-UI/hackemc/wiki/Hackathon-Check-List)
-
 * [Tools to Install] (https://github.com/EMC-UI/hackemc/wiki/Development-Environment-System-Setup)
+
+
+* [Team Lead Guide](https://github.com/EMC-UI/hackemc/wiki/Team-Lead-Guide)
 
 ## Helps & Hints
 * [Git Cheat Sheet] (https://github.com/EMC-UI/hackemc/blob/gh-pages/resources/git_cheat_sheet.pdf)
