@@ -10,3 +10,10 @@
 
 ## Tutorials
 [http://www.w3schools.com/](http://www.w3schools.com/)
+
+## Open APIs
+[Star Wars API] (https://swapi.co/)
+[Twitter] (https://dev.twitter.com/rest/public)\*
+[Marvel Comics] (http://developer.marvel.com/)\*
+
+\* requires a dev key
