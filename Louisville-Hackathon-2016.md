@@ -16,7 +16,7 @@ Drop-in and let us help you get your dev environment setup ( see instructions be
 * 8:30 - 9:00 - [Break Room] **Bagels / Donuts and Social Wake-Up** Stretching exercises provided by Duc Ho
 * 9:00 - 10:00 - [Break Room] **Keynote Speaker**
 * 10:00 - 10:30 - [Break Room] **Example / Seed Project Overview** Quick demo of the Projects
-* 10:30 - Noon - Team Hacking Session 1 (see room assignments.)
+* 10:30 - Noon - Team Hacking Session 1 (see room assignments below)
 * Noon-ish - [Break room] **Lunch** grab some grub and chat OR get back to hacking!
 * 12:30 - 4:30 - Team Hacking session 2 
 * 4:30 - [Red Cloud] Team Check-in  
@@ -40,3 +40,9 @@ Drop-in and let us help you get your dev environment setup ( see instructions be
 * [Coffee Monitoring App] (https://github.com/EMC-UI/coffee-monitor)
 * [Twitter App] (https://github.com/EMC-UI/emc-hack-tweets)
 
+## Room Assignments
+* Suicide Squad - Maroon
+* Caveman - Red Cloud
+* Poetic Pandas - Quiet Room / Visiting offices next to Red Cloud
+* Sapling - Quandry
+* Fantastic 5 - Conundrum
