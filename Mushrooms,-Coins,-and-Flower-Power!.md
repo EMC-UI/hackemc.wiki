@@ -18,5 +18,6 @@
 * [Movies] (https://www.themoviedb.org/documentation/api)
 * [GIFs] (http://gifbase.com/api)
 * [Colors] (http://www.colourlovers.com/api)
+* [Wikipedia] (https://www.mediawiki.org/wiki/API:Main_page)
 
 \* requires a dev key
