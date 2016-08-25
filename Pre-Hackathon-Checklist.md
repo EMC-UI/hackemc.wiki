@@ -6,7 +6,7 @@
    + Join the channel associated with your project
 1. Setup your Development Environment 
    + [Development Environment Setup System](https://github.com/EMC-UI/hackemc/wiki/Development-Environment-System-Setup)
-   + (for those interested a windows VM with the tools installed, please talk to Vince)
+   + (for those interested a windows VM with the tools installed, the OVF files to download for booting up up their own pre-configurted windows system are located at http://ibisfiles.lss.emc.com/hackathon - download all the hackathon-win7 files and use them to setup a new windows VM image)
 1. Review The projects
    + [emc-stash-widget] (https://github.com/EMC-UI/emc-stash-widget)
    + [coffee monitor] (https://github.com/EMC-UI/coffee-monitor)
