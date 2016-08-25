@@ -12,8 +12,11 @@
 [http://www.w3schools.com/](http://www.w3schools.com/)
 
 ## Open APIs
-[Star Wars API] (https://swapi.co/)
-[Twitter] (https://dev.twitter.com/rest/public)\*
-[Marvel Comics] (http://developer.marvel.com/)\*
+* [Star Wars API] (https://swapi.co/)
+* [Twitter] (https://dev.twitter.com/rest/public)\*
+* [Marvel Comics] (http://developer.marvel.com/)\*
+* [Movies] (https://www.themoviedb.org/documentation/api)
+* [GIFs] (http://gifbase.com/api)
+* [Colors] (http://www.colourlovers.com/api)
 
 \* requires a dev key
