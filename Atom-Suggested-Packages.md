@@ -21,7 +21,7 @@ This list is a work in progress and only scratches the surface of what is availa
 - editorconfig
 - emmet
 
-### visual/workspace helpers
+### Visual/Workspace Helpers
 - file-icons
 - highlight-line
 - pigments
@@ -33,6 +33,6 @@ This list is a work in progress and only scratches the surface of what is availa
 - linter
 - linter-jshint
 
-### tools and toys
+### Tools and Toys
 - bezier-curve-editor
 - svg-preview
