@@ -1,7 +1,7 @@
 #Welcome to the hackemc wiki!
 
 ## Upcoming events
-* [**Louisville EMC Hackathon 2016**](https://github.com/EMC-UI/hackemc/wiki/Louisville-Hackathon-2016) - August 29-30, 2016 - starts at 8:30 am _mmmm donuts!_
+* [**Louisville EMC Hackathon 2016**](https://github.com/EMC-UI/hackemc/wiki/Louisville-Hackathon-2016)<br/>August 29-30, 2016 - starts at 8:30 am _mmmm donuts!_
 
 ## Getting started
 * [Pre-Hackathon Check list](https://github.com/EMC-UI/hackemc/wiki/Pre-Hackathon-Checklist)
