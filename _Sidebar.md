@@ -1,0 +1,1 @@
+![2016 hackathon](https://github.com/EMC-UI/hackemc/blob/gh-pages/resources/sticker_2016.png)
