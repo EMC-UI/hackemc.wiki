@@ -16,7 +16,7 @@
 * Atom: https://atom.io/
 * Visual Code: https://code.visualstudio.com/
 
-## Package Managers
+## Package Managers / Tools
 * npm (installed as part of Node.js)
 * Ruby - http://rubyinstaller.org/
 * bower - `npm install -g bower` 
@@ -28,3 +28,14 @@
 ## Debug tools
 * Robomongo: GUI tool for Mongo https://robomongo.org/download
 * Chrome 
+
+## Test Run (to make sure you've got everything installed and working correctly)
+use git to clone, emc-ui project
+
+git clone ssh://git@ucas-stash.lss.emc.com/cuc/emc-ui.git
+cd emc-ui
+npm install
+bower install
+grunt serve
+
+hit localhost:9000 in Chrome and verify that EMC-UI comes up.
