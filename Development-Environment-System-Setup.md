@@ -32,10 +32,10 @@
 ## Test Run (to make sure you've got everything installed and working correctly)
 use git to clone, emc-ui project
 
-git clone ssh://git@ucas-stash.lss.emc.com/cuc/emc-ui.git
-cd emc-ui
-npm install
-bower install
-grunt serve
+* git clone ssh://git@ucas-stash.lss.emc.com/cuc/emc-ui.git
+* cd emc-ui
+* npm install
+* bower install
+* grunt serve
 
 hit localhost:9000 in Chrome and verify that EMC-UI comes up.
