@@ -46,3 +46,5 @@ Drop-in and let us help you get your dev environment setup ( see instructions be
 * Poetic Pandas - Quiet Room / Visiting offices next to Red Cloud
 * Sapling - Quandry
 * Fantastic 5 - Conundrum
+* OnPoint - Castle
+* The Team yet to be named (Sarah's team) - hideout next to Red Cloud 
