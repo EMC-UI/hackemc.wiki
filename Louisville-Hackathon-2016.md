@@ -47,4 +47,5 @@ Drop-in and let us help you get your dev environment setup ( see instructions be
 * Sapling - Quandry
 * Fantastic 5 - Conundrum
 * OnPoint - Castle
-* The Team yet to be named (Sarah's team) - hideout next to Red Cloud 
+* SMAG - hideout next to Red Cloud 
+* Memory Leaks - break room
