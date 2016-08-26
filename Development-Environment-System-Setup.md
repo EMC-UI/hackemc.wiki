@@ -14,6 +14,7 @@
 ### IDE ( Write Code )
 * Webstorm: https://www.jetbrains.com/webstorm/download/ (32bit friendly)
 * Atom: https://atom.io/
+  - [Atom Suggested Packages](/EMC-UI/hackemc/wiki/Atom-Suggested-Packages)
 * Visual Code: https://code.visualstudio.com/
 
 ## Package Managers / Tools
