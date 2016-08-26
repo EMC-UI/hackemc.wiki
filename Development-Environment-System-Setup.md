@@ -10,7 +10,7 @@
 * https://build-cool-stuff.slack.com/downloads
 
 ### IDE ( Write Code )
-* Webstorm: https://www.jetbrains.com/webstorm/download/
+* Webstorm: https://www.jetbrains.com/webstorm/download/ (32bit friendly)
 * Atom: https://atom.io/
 * Visual Code: https://code.visualstudio.com/
 
