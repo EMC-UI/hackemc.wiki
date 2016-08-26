@@ -1,13 +1,15 @@
 #Tools To Install
 
+## Slack ( Team Communication )
+* https://build-cool-stuff.slack.com/downloads
+
+## Dev Shell
 ### NodeJS ( Development Shell )
 * https://nodejs.org/en/download/
 
+## IDEs
 ### Git Desktop ( Source Control )
 * https://desktop.github.com/
-
-### Slack ( Team Communication )
-* https://build-cool-stuff.slack.com/downloads
 
 ### IDE ( Write Code )
 * Webstorm: https://www.jetbrains.com/webstorm/download/ (32bit friendly)
