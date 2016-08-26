@@ -23,3 +23,4 @@
 
 ## Debug tools
 * Robomongo: GUI tool for Mongo https://robomongo.org/download
+* Chrome 
