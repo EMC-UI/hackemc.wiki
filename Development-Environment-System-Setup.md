@@ -38,4 +38,4 @@ use git to clone, emc-ui project
 * bower install
 * grunt serve
 
-hit localhost:9000 in Chrome and verify that EMC-UI comes up.
+hit http://localhost:9000 in Chrome and verify that EMC-UI comes up.
