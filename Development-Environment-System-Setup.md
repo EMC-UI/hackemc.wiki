@@ -14,5 +14,10 @@
 * Atom: https://atom.io/
 * Visual Code: https://code.visualstudio.com/
 
+## Package Managers
+* Ruby - http://rubyinstaller.org/
+* bower - `npm install bower` 
+* npm (installed as part of Node.js)
+
 ## Debug tools
 * Robomongo: GUI tool for Mongo https://robomongo.org/download
