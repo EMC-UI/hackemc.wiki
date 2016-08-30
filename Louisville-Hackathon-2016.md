@@ -51,11 +51,11 @@ Drop-in and let us help you get your dev environment setup ( see instructions be
 * Memory Leaks - break room
 
 ## Team Demo - (Tuesday 3:30pm - 5pm)
+* Memory Leaks
 * Fantastic 5
 * OnPoint 
 * Poetic Pandas
 * Sampling
 * SMAG
 * Suicide Squad
-* Memory Leaks
 * Caveman
