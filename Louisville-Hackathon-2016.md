@@ -50,7 +50,7 @@ Drop-in and let us help you get your dev environment setup ( see instructions be
 * SMAG - hideout next to Red Cloud 
 * Memory Leaks - break room
 
-## Team Demo - (Tuesday 3:30pm - 5pm)
+## Team Demo - (Tuesday 4pm - 5pm)
 * Memory Leaks
 * Fantastic 5
 * OnPoint 
