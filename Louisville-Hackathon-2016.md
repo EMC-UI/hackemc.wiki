@@ -49,3 +49,13 @@ Drop-in and let us help you get your dev environment setup ( see instructions be
 * OnPoint - Castle
 * SMAG - hideout next to Red Cloud 
 * Memory Leaks - break room
+
+## Demos (Tuesday 3:30pm - 5pm)
+* Fantastic 5
+* OnPoint 
+* Poetic Pandas
+* Sampling
+* SMAG
+* Suicide Squad
+* Memory Leaks
+* Caveman
